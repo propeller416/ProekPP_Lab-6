@@ -1,0 +1,14 @@
+C:\Users\MSI 2024\source\repos\LR_6_PR\bin\Debug\net8.0\LR_6_PR.exe
+C:\Users\MSI 2024\source\repos\LR_6_PR\bin\Debug\net8.0\LR_6_PR.deps.json
+C:\Users\MSI 2024\source\repos\LR_6_PR\bin\Debug\net8.0\LR_6_PR.runtimeconfig.json
+C:\Users\MSI 2024\source\repos\LR_6_PR\bin\Debug\net8.0\LR_6_PR.dll
+C:\Users\MSI 2024\source\repos\LR_6_PR\bin\Debug\net8.0\LR_6_PR.pdb
+C:\Users\MSI 2024\source\repos\LR_6_PR\obj\Debug\net8.0\LR_6_PR.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI 2024\source\repos\LR_6_PR\obj\Debug\net8.0\LR_6_PR.AssemblyInfoInputs.cache
+C:\Users\MSI 2024\source\repos\LR_6_PR\obj\Debug\net8.0\LR_6_PR.AssemblyInfo.cs
+C:\Users\MSI 2024\source\repos\LR_6_PR\obj\Debug\net8.0\LR_6_PR.csproj.CoreCompileInputs.cache
+C:\Users\MSI 2024\source\repos\LR_6_PR\obj\Debug\net8.0\LR_6_PR.dll
+C:\Users\MSI 2024\source\repos\LR_6_PR\obj\Debug\net8.0\refint\LR_6_PR.dll
+C:\Users\MSI 2024\source\repos\LR_6_PR\obj\Debug\net8.0\LR_6_PR.pdb
+C:\Users\MSI 2024\source\repos\LR_6_PR\obj\Debug\net8.0\LR_6_PR.genruntimeconfig.cache
+C:\Users\MSI 2024\source\repos\LR_6_PR\obj\Debug\net8.0\ref\LR_6_PR.dll
